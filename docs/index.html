@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Benchmark · Evaluación reproducible de modelos y agentes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="#inicio">AI Benchmark</a>
+        <div class="nav-links">
+          <a href="#vision">Visión</a>
+          <a href="#pipeline">Pipeline</a>
+          <a href="#metricas">Métricas</a>
+          <a href="#documentacion">Documentación</a>
+        </div>
+        <a class="cta" href="#comenzar">Comenzar</a>
+      </nav>
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Benchmark reproducible · IA aplicada</p>
+          <h1>Evalúa modelos y agentes con señales claras, comparables y accionables.</h1>
+          <p class="lead">
+            Diseñado para equipos que necesitan medir calidad, consistencia y costo operativo con
+            trazabilidad completa. Configura, ejecuta, compara y reporta resultados listos para
+            tomar decisiones.
+          </p>
+          <div class="hero-actions">
+            <a class="cta" href="#comenzar">Ejecutar benchmark</a>
+            <a class="ghost" href="#documentacion">Ver documentación</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <span>3</span>
+              <p>Tareas base listas</p>
+            </div>
+            <div>
+              <span>JSON</span>
+              <p>Exportación opcional</p>
+            </div>
+            <div>
+              <span>CLI</span>
+              <p>Pipeline automatizado</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="card-header">
+            <p>Ejemplo rápido</p>
+            <span class="badge">CLI</span>
+          </div>
+          <pre><code>python -m benchmark.run \
+  --config configs/default.yaml \
+  --tasks smoke</code></pre>
+          <div class="card-footer">
+            <p>Resultado: métricas agregadas + salida JSON opcional.</p>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="vision">
+        <div class="section-header">
+          <h2>Claridad desde el objetivo hasta el reporte.</h2>
+          <p>
+            Cada ejecución sigue un flujo repetible con trazas, métricas estándar y resultados
+            listos para auditoría interna o comparación entre proveedores.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Reproducible por diseño</h3>
+            <p>
+              Configura tareas y modelos en YAML para replicar escenarios reales sin ambigüedades.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Señales clave</h3>
+            <p>
+              Compara tasa de éxito, puntaje medio, duración y costo estimado con una misma
+              metodología.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Listo para integraciones</h3>
+            <p>
+              Exporta resultados en JSON y conecta con dashboards o pipelines de MLOps.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt" id="pipeline">
+        <div class="section-header">
+          <h2>Pipeline end-to-end</h2>
+          <p>
+            Desde la definición de tareas hasta la consolidación de métricas, todo el flujo se
+            ejecuta desde la CLI con pasos claros.
+          </p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-step">
+            <span>1</span>
+            <div>
+              <h3>Configura el experimento</h3>
+              <p>Define el modelo, parámetros y tareas en <code>configs/default.yaml</code>.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span>2</span>
+            <div>
+              <h3>Ejecuta el benchmark</h3>
+              <p>Usa la CLI para correr tareas puntuales o suites completas.</p>
+            </div>
+          </div>
+          <div class="timeline-step">
+            <span>3</span>
+            <div>
+              <h3>Analiza resultados</h3>
+              <p>Recibe métricas agregadas y exporta JSON para reporting.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="metricas">
+        <div class="section-header">
+          <h2>Métricas alineadas con el negocio.</h2>
+          <p>
+            Combina calidad y eficiencia para tomar decisiones informadas sobre costo, tiempo y
+            consistencia.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Tasa de éxito</h3>
+            <p>Porcentaje de tareas completadas con los criterios esperados.</p>
+          </article>
+          <article class="card">
+            <h3>Puntaje medio</h3>
+            <p>Calidad promedio según las reglas de evaluación definidas.</p>
+          </article>
+          <article class="card">
+            <h3>Duración media</h3>
+            <p>Tiempo de ejecución por tarea para optimizar latencia.</p>
+          </article>
+          <article class="card">
+            <h3>Costo estimado</h3>
+            <p>Estimación de costo operativo para comparativas justas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt" id="comenzar">
+        <div class="section-header">
+          <h2>Comienza en minutos</h2>
+          <p>Guía rápida para instalar dependencias, ejecutar y exportar resultados.</p>
+        </div>
+        <div class="split">
+          <div class="card">
+            <h3>Instalación</h3>
+            <pre><code>git clone &lt;URL_DEL_REPOSITORIO&gt;
+cd ai-benchmark
+pip install -r requirements.txt</code></pre>
+          </div>
+          <div class="card">
+            <h3>Ejecutar</h3>
+            <pre><code>python -m benchmark.run \
+  --config configs/default.yaml
+
+python -m benchmark.run \
+  --config configs/default.yaml \
+  --tasks smoke --json</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="documentacion">
+        <div class="section-header">
+          <h2>Documentación y referencias</h2>
+          <p>
+            Consulta las guías oficiales para profundizar en las herramientas que soportan el
+            benchmark.
+          </p>
+        </div>
+        <div class="grid">
+          <a class="card link-card" href="https://docs.python.org/3/" target="_blank" rel="noreferrer">
+            <h3>Python 3</h3>
+            <p>Referencia oficial del lenguaje y su librería estándar.</p>
+          </a>
+          <a class="card link-card" href="https://pip.pypa.io/en/stable/" target="_blank" rel="noreferrer">
+            <h3>Pip</h3>
+            <p>Gestor de paquetes recomendado para instalar dependencias.</p>
+          </a>
+          <a class="card link-card" href="https://yaml.org/spec/" target="_blank" rel="noreferrer">
+            <h3>YAML</h3>
+            <p>Especificación oficial para definir configuraciones reproducibles.</p>
+          </a>
+          <a class="card link-card" href="https://git-scm.com/doc" target="_blank" rel="noreferrer">
+            <h3>Git</h3>
+            <p>Documentación de control de versiones para colaboración.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <h3>AI Benchmark</h3>
+        <p>Comparativas confiables para modelos y agentes de IA.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#metricas">Métricas</a>
+        <a href="#documentacion">Documentación</a>
+      </div>
+    </footer>
+  </body>
+</html>
