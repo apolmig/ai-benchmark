@@ -1,0 +1,22 @@
+runtime:
+  cost_per_second: 0.0025
+
+tasks:
+  - smoke
+  - math
+  - text
+
+task_configs:
+  smoke:
+    payload: "ok"
+    expected: "ok"
+  math:
+    expression: "(12 / 4) + (7 * 3)"
+    answer: 23.0
+  text:
+    prompt: "Benchmarking focuses on speed, quality, and cost for AI agents."
+    targets:
+      - speed
+      - quality
+      - cost
+    min_score: 0.67
